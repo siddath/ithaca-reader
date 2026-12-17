@@ -33,7 +33,7 @@
     "marked": "^18.1.2",
     "sanitize-html": "^2.18.1",
     "typescript": "^7.0.2",
-    "vite": "^8.3.5"
+    "vite": "^8.4.4"
   },
   "description": "A configurable reading edition for novels, epics and close-reading companions.",
   "license": "MIT",
